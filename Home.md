@@ -49,6 +49,7 @@ Each of Admin API have the following method:
 
 kong()->consumer()->index(); // get list of consumers
 kong()->consumer()->show($identifier); // get consumer details
+kong()->consumer()->store($$data); // store consumer details
 kong()->consumer()->update($identifier, $data); // update consumer details
 kong()->consumer()->delete($identifier); // delete a consumer
 ```
