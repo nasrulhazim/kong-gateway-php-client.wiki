@@ -64,8 +64,14 @@ But exceptions on following Admin API, which have different method being disable
     - have additional `setTargetAddressHealthy($targetOrId, $address)`, `setTargetAddressUnhealthy($targetOrId, $address)`, `setTargetHealthy($targetOrId)`, `setTargetUnhealthy($targetOrId)` method.
 
 
+## Multiple Connections (WIP)
 
+You can define multiple connections in the configuration file.
 
+```php
+kong('control-plane')->...
+kong('data-plane')->...
+```
 
 ### TODO
 
