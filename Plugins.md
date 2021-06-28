@@ -1,3 +1,7 @@
+### Configuration
+
+Kong Gateway Plugins are configured in `config/kong.php` on `plugins` key. Alias name used to call the plugin. Any additional methods are subject to each plugin APIs.
+
 ### Enable Plugin
 
 ```php
@@ -22,13 +26,4 @@ You can use plugins published in [Kong Hub](https://docs.konghq.com/hub/) and li
 
 * [Proxy Cache](https://docs.konghq.com/hub/kong-inc/proxy-cache/)
 
-To use the plugin, simply call:
-
-```php
-kong()->plugin('proxy-cache')->purge();
-```
-
-The `proxy-cache` is defined in `config/kong.php`.
-
-All plugin methods are subject to the plugin APIs.
 
