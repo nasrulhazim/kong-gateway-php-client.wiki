@@ -9,3 +9,5 @@
 [Usage](https://github.com/nasrulhazim/kong-gateway-php-client/wiki/Usage)
 
 [Plugins](https://github.com/nasrulhazim/kong-gateway-php-client/wiki/Plugins)
+
+* [Proxy Cache](https://github.com/nasrulhazim/kong-gateway-php-client/wiki/Proxy-Cache)
